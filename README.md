@@ -57,7 +57,7 @@ Para análisis de liga completa las opciones son:
 
 ```bash
 pip install uv
-uv add statsbombpy mplsoccer pandas matplotlib seaborn
+uv sync
 jupyter notebook
 ```
 
