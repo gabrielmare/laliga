@@ -1,0 +1,12 @@
+# entorno virtual
+.venv/
+
+# jupyter
+.ipynb_checkpoints/
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+
+# uv.lock
